@@ -1,0 +1,1 @@
+# Gestor de Recetas — SPA con React y Firebase\n\n1. Clonar repo\n2. npm install\n3. Configurar Firebase en src/api/firebase.js\n4. npm start\n
